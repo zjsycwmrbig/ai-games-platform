@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-18T11:32:46.687Z",
+  "generatedAt": "2026-12-18T11:43:42.368Z",
   "platform": {
     "name": "AI Games Hub",
     "topic": "ai-minigame",
@@ -11,19 +11,19 @@
     {
       "id": "zjsycwmrbig/ai-games-template",
       "repoUrl": "https://github.com/zjsycwmrbig/ai-games-template",
-      "playUrl": "https://zjsycwmrbig.github.io/ai-games-template/",
+      "playUrl": "https://zjsycwmrbig.github.io/ai-games-template/index.html",
       "defaultLocale": "zh-CN",
       "locales": {
         "zh-CN": {
-          "name": "信号节点（官方模板示例）",
-          "summary": "演示仓库隔离本地存档、存档导入导出与零后端局域网 WebRTC 联机的官方模板小游戏"
+          "name": "信号节点（模板示例）",
+          "summary": "基于 AI Games 模板构建的示例小游戏，演示仓库隔离本地存档、导入导出与局域网联机脚手架"
         },
         "en-US": {
-          "name": "Signal Grid (Official Template Demo)",
-          "summary": "Official starter mini-game demonstrating repo-isolated storage, save import/export, and serverless LAN WebRTC"
+          "name": "Signal Grid (Template Demo)",
+          "summary": "Starter mini-game demonstrating repo-scoped browser storage, save import/export, and LAN WebRTC helper"
         }
       },
-      "logoUrl": "./assets/demo-logo.svg",
+      "logoUrl": "https://zjsycwmrbig.github.io/ai-games-template/assets/logo.svg",
       "modes": [
         "singleplayer",
         "lan"
@@ -35,7 +35,6 @@
       "tags": [
         "template",
         "puzzle",
-        "coop",
         "starter"
       ],
       "features": {
@@ -43,55 +42,65 @@
         "saveImportExport": true,
         "cloudSave": false
       },
+      "ai": {
+        "generatedBy": "template",
+        "engine": "vanilla-js"
+      },
       "stats": {
-        "stars": 42,
-        "forks": 12,
-        "watchers": 8,
-        "openIssues": 1,
-        "pushedAt": "2026-12-18T11:32:46.687Z",
-        "popularityScore": 155
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "openIssues": 0,
+        "pushedAt": "2026-12-18T11:33:47Z",
+        "popularityScore": 5
       }
     },
     {
-      "id": "demo-studio/starlight-2048",
-      "repoUrl": "https://github.com/demo-studio/starlight-2048",
-      "playUrl": "https://demo-studio.github.io/starlight-2048/",
+      "id": "zjsycwmrbig/dice-high-low",
+      "repoUrl": "https://github.com/zjsycwmrbig/dice-high-low",
+      "playUrl": "https://zjsycwmrbig.github.io/dice-high-low/index.html",
       "defaultLocale": "zh-CN",
       "locales": {
         "zh-CN": {
-          "name": "星光 2048",
-          "summary": "极简纯单机合成益智游戏，支持离线浏览器自动存档与 JSON 存档迁移"
+          "name": "双人骰子猜大小",
+          "summary": "仅限双人游玩的无限轮数骰子猜大小小游戏，支持局域网 P2P 实时联机与同屏双人对战，手机与电脑端全适配"
         },
         "en-US": {
-          "name": "Starlight 2048",
-          "summary": "Minimalist single-player merge puzzle with repo-scoped local auto-save and JSON export"
+          "name": "Dice High-Low Duo",
+          "summary": "Endless 2-player dice high-low duel over serverless LAN WebRTC or local pass-and-play, tailored for mobile and desktop"
         }
       },
-      "logoUrl": "./assets/demo-logo.svg",
+      "logoUrl": "https://zjsycwmrbig.github.io/dice-high-low/assets/logo.svg",
       "modes": [
-        "singleplayer"
+        "lan"
       ],
       "players": {
-        "min": 1,
-        "max": 1
+        "min": 2,
+        "max": 2
       },
       "tags": [
-        "puzzle",
-        "casual",
-        "offline"
+        "dice",
+        "two-player",
+        "endless",
+        "lan",
+        "casual"
       ],
       "features": {
         "localSave": true,
         "saveImportExport": true,
         "cloudSave": false
       },
+      "ai": {
+        "generatedBy": "antigravity",
+        "engine": "vanilla-js"
+      },
       "stats": {
-        "stars": 128,
-        "forks": 19,
-        "watchers": 15,
-        "openIssues": 2,
-        "pushedAt": "2026-12-18T11:32:46.687Z",
-        "popularityScore": 427
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "openIssues": 0,
+        "pushedAt": "2026-12-18T11:42:30Z",
+        "popularityScore": 5
       }
     }
   ]
