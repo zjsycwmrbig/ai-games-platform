@@ -54,11 +54,13 @@ Because GitHub Pages has no self-hosted signaling backend, games declaring `"lan
 - **Short Room Key (Default <= 4 Characters)**:
   - Unless the game author explicitly overrides the room-code policy, the room key **SHOULD** be **at most 4 characters** (default: a 4-digit numeric code such as `4827`, mobile-keypad friendly).
   - Do **NOT** require players to manually copy/paste raw multi-hundred-character WebRTC SDP Offer/Answer blobs in the default flow.
-- **Host-Authoritative State Sync**: Host runs simulation/randomness, Guest sends inputs, Host broadcasts authoritative snapshots.
-- **Automatic Signaling + LAN WebRTC DataChannel**:
-  1. Host clicks **Create Room** -> gets a 4-digit room code (namespaced internally as `aigame/v1/<owner>__<repo>/<code >` so different games never collide).
-  2. Guest enters the 4-digit code and clicks **Join Room** -> WebRTC Offer/Answer is exchanged automatically over a zero-backend public WSS signaling broker (`src/lib/lan-webrtc.js`).
-  3. Direct LAN WebRTC DataChannel opens automatically; if campus/corporate Wi-Fi AP isolation blocks P2P ICE, `lan-webrtc.js` seamlessly falls back to WSS room relay so the 4-digit code still works reliably.
+- **Host-Authoritative Star Topology (房主负责制)**:
+  - Host maintains all guest connections (`maxPlayers`, e.g. `2` for 1v1 or `4–8` for party games), enforces room capacity (`room-full`), runs authoritative randomness/rules, and coordinates/forwards state via `broadcast()` / `sendTo(peerId)`.
+  - Each Guest connects only to the Host and submits player intents.
+- **Automatic Trickle-ICE WebRTC + Relay Fallback**:
+  1. Host clicks **Create Room** -> gets a 4-digit room code (namespaced internally as `aigame/v1/<owner>__<repo>/<code>` so different games never collide).
+  2. Guest enters the 4-digit code and clicks **Join Room** -> Trickle-ICE WebRTC Offer/Answer/Candidates are exchanged automatically over a deterministic WSS signaling broker (or an optional user-specified LAN host `ws://`/`wss://` endpoint).
+  3. Direct LAN WebRTC DataChannel opens automatically on the same Wi-Fi; if campus/corporate AP isolation blocks P2P ICE, `lan-webrtc.js` seamlessly switches to WSS room relay with heartbeat Ping/Pong & RTT feedback.
 - Reference implementation is included in `ai-games-template/src/lib/lan-webrtc.js`.
 
 ## 4. Static Deployment Best Practices for AI Agents
