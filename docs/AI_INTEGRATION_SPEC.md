@@ -67,7 +67,7 @@ The platform **does NOT enforce** how a game implements persistence or networkin
 - **Local Temporary Progress**: Browser `IndexedDB` or `localStorage`, strictly namespaced by `<owner>/<repo>`.
 - **Save Import / Export**: JSON or compressed save-code export/import for cross-device backup.
 - **Persistent Cloud Progress**: Optional GitHub Private Gist or Issue-based persistence.
-- **LAN Multiplayer**: Dual-track Host-Authoritative Star Topology using a **short room key (at most 4 characters by default**, e.g. 4-digit numeric code, unless explicitly changed by the game author): Track 1 uses zero-backend Trickle-ICE WebRTC + WSS fallback on GitHub Pages; Track 2 uses the bundled zero-dependency `scripts/lan-host.mjs` for 100% offline LAN hosting, signaling, and room discovery.
+- **LAN Multiplayer**: Host-Authoritative Star Topology using a **short room key (at most 4 characters by default**, e.g. 4-digit numeric code, unless explicitly changed by the game author), with automatic Trickle-ICE WebRTC P2P and seamless WSS relay fallback (`src/lib/lan-webrtc.js`).
 
 ## 4. Ranking & Popularity Signals
 The platform computes game popularity exclusively from **GitHub native repository metrics** collected during scheduled Actions scans:

@@ -49,23 +49,20 @@ Currently the platform focuses on two modes declared in `game.manifest.json -> m
 1. **`singleplayer`**: Pure client-side loop, zero network dependency.
 2. **`lan`**: Serverless peer-to-peer over **WebRTC DataChannel**.
 
-### Recommended Dual-Track LAN Pattern (Short Room Code <= 4 Chars)
-Because pure HTTPS browser pages cannot open listening sockets or send UDP LAN broadcasts, games declaring `"lan"` **SHOULD** use the template's **Dual-Track** architecture (`src/lib/lan-webrtc.js` + `scripts/lan-host.mjs`):
+### Recommended LAN Multiplayer Pattern (4-Char Room Code + Host-Authoritative Star Topology)
+Games declaring `"lan"` **SHOULD** use the template's single unified zero-backend LAN workflow (`src/lib/lan-webrtc.js`):
 
 - **Short Room Key (Default <= 4 Characters)**:
   - Unless the game author explicitly overrides `maxCodeLength`, the room key **SHOULD** be **at most 4 characters** (default: 4-digit numeric code such as `4827`, mobile-keypad friendly).
-  - Do **NOT** require players to manually copy/paste raw multi-hundred-character WebRTC SDP blobs in the default flow.
+  - Do **NOT** require players to manually copy/paste raw multi-hundred-character WebRTC SDP blobs.
 - **Host-Authoritative Star Topology (房主负责制)**:
-  - Host maintains all guest connections (`maxPlayers`, e.g. `2` for 1v1 or `4–8` for party games), enforces room capacity (`room-full`), runs authoritative randomness/rules, and coordinates/forwards state via `broadcast()` / `sendTo(peerId)`.
-  - Each Guest connects only to the Host and submits player intents.
-- **Track 1 — GitHub Pages Zero-Setup (Default on HTTPS)**:
-  - Uses a deterministic public WSS signaling broker (`wss://broker.emqx.io:8084/mqtt`) scoped to `aigame/v1/<owner>__<repo>/<code>` to exchange Trickle-ICE WebRTC Offer/Answer/Candidates automatically.
+  - Host creates the room, maintains all guest connections (`maxPlayers`, e.g. `2` for 1v1, `4–16` for party/turn-based games, `4–8` for real-time action games), enforces room capacity (`room-full`), runs authoritative randomness/rules, and coordinates/forwards state via `broadcast()` / `sendTo(peerId)`.
+  - Each Guest enters the 4-digit code to connect directly to the Host and submits player intents.
+- **Automatic Trickle-ICE WebRTC P2P + Relay Fallback**:
+  - Uses a deterministic public WSS signaling broker (`wss://broker.emqx.io:8084/mqtt`, customizable via `brokerUrl` if the author self-hosts) scoped to `aigame/v1/<owner>__<repo>/<code>` to exchange Trickle-ICE WebRTC Offer/Answer/Candidates automatically.
   - Direct LAN WebRTC DataChannel opens automatically on the same Wi-Fi; if campus/corporate AP isolation blocks P2P ICE, `lan-webrtc.js` seamlessly switches to WSS room relay with heartbeat Ping/Pong & RTT feedback.
-  - *Note*: Public brokers are free and zero-config, but have no SLA and are unsuitable for sensitive/commercial data.
-- **Track 2 — 100% Offline LAN Host (`node scripts/lan-host.mjs`)**:
-  - Every template-generated game includes a zero-dependency local host script (`scripts/lan-host.mjs`) that serves the game over LAN HTTP (`http://<LAN-IP>:8080/`) AND provides a built-in same-origin WebSocket signaling & room-discovery endpoint (`/lan-ws` + `/api/lan-info`).
-  - When players on the same Wi-Fi open the host's LAN URL, `lan-webrtc.js` automatically calls `detectLocalLanHost()` and switches to **100% local LAN signaling** (zero internet, zero public broker, 1–3ms latency, automatic LAN room discovery).
-- Reference implementation is included in `ai-games-template/src/lib/lan-webrtc.js` and `ai-games-template/scripts/lan-host.mjs`.
+  - *Note*: Public brokers are free and zero-config for casual open-source games, but have no SLA and must not be used for sensitive/commercial data.
+- Reference implementation is included in `ai-games-template/src/lib/lan-webrtc.js`.
 
 ## 4. Static Deployment Best Practices for AI Agents
 - Keep the build step optional; vanilla HTML + ES Modules works out of the box on GitHub Pages.
