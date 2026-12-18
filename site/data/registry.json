@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-18T11:32:46.687Z",
+  "platform": {
+    "name": "AI Games Hub",
+    "topic": "ai-minigame",
+    "templateRepo": "zjsycwmrbig/ai-games-template",
+    "platformRepo": "zjsycwmrbig/ai-games-platform"
+  },
+  "games": [
+    {
+      "id": "zjsycwmrbig/ai-games-template",
+      "repoUrl": "https://github.com/zjsycwmrbig/ai-games-template",
+      "playUrl": "https://zjsycwmrbig.github.io/ai-games-template/",
+      "defaultLocale": "zh-CN",
+      "locales": {
+        "zh-CN": {
+          "name": "信号节点（官方模板示例）",
+          "summary": "演示仓库隔离本地存档、存档导入导出与零后端局域网 WebRTC 联机的官方模板小游戏"
+        },
+        "en-US": {
+          "name": "Signal Grid (Official Template Demo)",
+          "summary": "Official starter mini-game demonstrating repo-isolated storage, save import/export, and serverless LAN WebRTC"
+        }
+      },
+      "logoUrl": "./assets/demo-logo.svg",
+      "modes": [
+        "singleplayer",
+        "lan"
+      ],
+      "players": {
+        "min": 1,
+        "max": 2
+      },
+      "tags": [
+        "template",
+        "puzzle",
+        "coop",
+        "starter"
+      ],
+      "features": {
+        "localSave": true,
+        "saveImportExport": true,
+        "cloudSave": false
+      },
+      "stats": {
+        "stars": 42,
+        "forks": 12,
+        "watchers": 8,
+        "openIssues": 1,
+        "pushedAt": "2026-12-18T11:32:46.687Z",
+        "popularityScore": 155
+      }
+    },
+    {
+      "id": "demo-studio/starlight-2048",
+      "repoUrl": "https://github.com/demo-studio/starlight-2048",
+      "playUrl": "https://demo-studio.github.io/starlight-2048/",
+      "defaultLocale": "zh-CN",
+      "locales": {
+        "zh-CN": {
+          "name": "星光 2048",
+          "summary": "极简纯单机合成益智游戏，支持离线浏览器自动存档与 JSON 存档迁移"
+        },
+        "en-US": {
+          "name": "Starlight 2048",
+          "summary": "Minimalist single-player merge puzzle with repo-scoped local auto-save and JSON export"
+        }
+      },
+      "logoUrl": "./assets/demo-logo.svg",
+      "modes": [
+        "singleplayer"
+      ],
+      "players": {
+        "min": 1,
+        "max": 1
+      },
+      "tags": [
+        "puzzle",
+        "casual",
+        "offline"
+      ],
+      "features": {
+        "localSave": true,
+        "saveImportExport": true,
+        "cloudSave": false
+      },
+      "stats": {
+        "stars": 128,
+        "forks": 19,
+        "watchers": 15,
+        "openIssues": 2,
+        "pushedAt": "2026-12-18T11:32:46.687Z",
+        "popularityScore": 427
+      }
+    }
+  ]
+}

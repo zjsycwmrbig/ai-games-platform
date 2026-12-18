@@ -1,0 +1,15 @@
+{
+  "platformName": "AI Games Hub",
+  "platformTopic": "ai-minigame",
+  "manifestFile": "game.manifest.json",
+  "manifestVersion": "1.0",
+  "templateRepo": "zjsycwmrbig/ai-games-template",
+  "platformRepo": "zjsycwmrbig/ai-games-platform",
+  "maxReposPerScan": 200,
+  "popularityWeights": {
+    "star": 3.0,
+    "fork": 2.0,
+    "recentPushBonus30d": 5.0,
+    "recentPushBonus90d": 2.0
+  }
+}
