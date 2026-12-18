@@ -108,7 +108,8 @@ async function init() {
       `强制要求：`,
       `1. 严格遵守仓库内 AGENTS.md 与 game.manifest.json 规范（填写正确的 <owner>/<repo>、中英文名称与简介、logo、modes 声明 singleplayer/lan、tags）。`,
       `2. 本地存储/IndexedDB 标识符必须与 <owner>/<repo> 强绑定，避免同作者多个 GitHub Pages 仓库冲突。`,
-      `3. 完成后运行 node scripts/validate-manifest.mjs 确保校验通过。`,
+      `3. 若包含局域网联机（lan），房间密钥默认最多 4 位（推荐 4 位数字房间码，复用模板内 src/lib/lan-webrtc.js 自动信令），除非作者明确自行更改。`,
+      `4. 完成后运行 node scripts/validate-manifest.mjs 确保校验通过。`,
     ].join("\n");
     try {
       await navigator.clipboard.writeText(promptText);

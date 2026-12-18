@@ -67,7 +67,7 @@ The platform **does NOT enforce** how a game implements persistence or networkin
 - **Local Temporary Progress**: Browser `IndexedDB` or `localStorage`, strictly namespaced by `<owner>/<repo>`.
 - **Save Import / Export**: JSON or compressed save-code export/import for cross-device backup.
 - **Persistent Cloud Progress**: Optional GitHub Private Gist or Issue-based persistence.
-- **LAN Multiplayer**: Serverless WebRTC DataChannel with manual offer/answer code exchange.
+- **LAN Multiplayer**: Serverless WebRTC DataChannel using a **short room key (at most 4 characters by default**, e.g. 4-digit numeric code, unless explicitly changed by the game author) with automatic signaling and host-authoritative sync.
 
 ## 4. Ranking & Popularity Signals
 The platform computes game popularity exclusively from **GitHub native repository metrics** collected during scheduled Actions scans:

@@ -49,13 +49,16 @@ Currently the platform focuses on two modes declared in `game.manifest.json -> m
 1. **`singleplayer`**: Pure client-side loop, zero network dependency.
 2. **`lan`**: Serverless peer-to-peer over **WebRTC DataChannel**.
 
-### Recommended Zero-Server LAN Pattern
-Because GitHub Pages has no backend signaling server:
-- Use **Host-Authoritative** state sync (Host runs simulation, Guest sends inputs, Host broadcasts state snapshots).
-- Use **Manual Offer / Answer Code Exchange** (compressed SDP JSON copied as text or QR code):
-  1. Host creates `RTCPeerConnection` + `DataChannel("game")`, waits for ICE gathering to finish, and outputs a compact **Room Code (Offer)**.
-  2. Guest pastes Room Code, generates an **Answer Code**, and sends it back.
-  3. Host pastes Answer Code -> direct LAN P2P connection established (same Wi-Fi automatically routes locally via host ICE candidates).
+### Recommended Zero-Server LAN Pattern (Short Room Code <= 4 Chars)
+Because GitHub Pages has no self-hosted signaling backend, games declaring `"lan"` **SHOULD** keep room joining effortless:
+- **Short Room Key (Default <= 4 Characters)**:
+  - Unless the game author explicitly overrides the room-code policy, the room key **SHOULD** be **at most 4 characters** (default: a 4-digit numeric code such as `4827`, mobile-keypad friendly).
+  - Do **NOT** require players to manually copy/paste raw multi-hundred-character WebRTC SDP Offer/Answer blobs in the default flow.
+- **Host-Authoritative State Sync**: Host runs simulation/randomness, Guest sends inputs, Host broadcasts authoritative snapshots.
+- **Automatic Signaling + LAN WebRTC DataChannel**:
+  1. Host clicks **Create Room** -> gets a 4-digit room code (namespaced internally as `aigame/v1/<owner>__<repo>/<code >` so different games never collide).
+  2. Guest enters the 4-digit code and clicks **Join Room** -> WebRTC Offer/Answer is exchanged automatically over a zero-backend public WSS signaling broker (`src/lib/lan-webrtc.js`).
+  3. Direct LAN WebRTC DataChannel opens automatically; if campus/corporate Wi-Fi AP isolation blocks P2P ICE, `lan-webrtc.js` seamlessly falls back to WSS room relay so the 4-digit code still works reliably.
 - Reference implementation is included in `ai-games-template/src/lib/lan-webrtc.js`.
 
 ## 4. Static Deployment Best Practices for AI Agents
