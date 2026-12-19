@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-19T02:54:57.689Z",
+  "generatedAt": "2026-12-19T04:16:31.116Z",
   "platform": {
     "name": "AI Games Hub",
     "topic": "ai-minigame",
@@ -100,6 +100,56 @@
         "watchers": 0,
         "openIssues": 0,
         "pushedAt": "2026-12-18T12:35:22Z",
+        "popularityScore": 5
+      }
+    },
+    {
+      "id": "zjsycwmrbig/drink-game",
+      "repoUrl": "https://github.com/zjsycwmrbig/drink-game",
+      "playUrl": "https://zjsycwmrbig.github.io/drink-game/index.html",
+      "defaultLocale": "zh-CN",
+      "locales": {
+        "zh-CN": {
+          "name": "Drink Game · 扑克酒局环",
+          "summary": "手机端专属多人局域网扑克聚会游戏：环形卡通座次、52张牌全套玩法（逛三园/逢七过/小姐/精神病/捂鼻子/上厕所/免喝牌/K控酒量）与成员趣味互动"
+        },
+        "en-US": {
+          "name": "Drink Game · Party Card Ring",
+          "summary": "Mobile-first multiplayer LAN party poker game with a cartoon player ring, full 52-card rule mapping, hand/status cards, and fun player interactions"
+        }
+      },
+      "logoUrl": "https://zjsycwmrbig.github.io/drink-game/assets/logo.svg",
+      "modes": [
+        "lan"
+      ],
+      "players": {
+        "min": 2,
+        "max": 12
+      },
+      "tags": [
+        "party",
+        "cards",
+        "multiplayer",
+        "lan",
+        "mobile",
+        "social"
+      ],
+      "features": {
+        "localSave": true,
+        "saveImportExport": true,
+        "cloudSave": false
+      },
+      "ai": {
+        "generatedBy": "antigravity",
+        "engine": "vanilla-js",
+        "promptSummary": "Mobile-first multiplayer LAN party card ring game with full 52-card rule mapping (A-K), hand cards, passive status cards (2/10), mini-games (3/6/9, 7), and avatar interactions"
+      },
+      "stats": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "openIssues": 0,
+        "pushedAt": "2026-12-19T04:15:07Z",
         "popularityScore": 5
       }
     }
