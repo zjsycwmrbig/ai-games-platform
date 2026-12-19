@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-19T11:10:52.537Z",
+  "generatedAt": "2026-12-19T16:10:59.962Z",
   "platform": {
     "name": "AI Games Hub",
     "topic": "ai-minigame",
@@ -57,6 +57,53 @@
       }
     },
     {
+      "id": "zjsycwmrbig/ai-games-template",
+      "repoUrl": "https://github.com/zjsycwmrbig/ai-games-template",
+      "playUrl": "https://zjsycwmrbig.github.io/ai-games-template/index.html",
+      "defaultLocale": "zh-CN",
+      "locales": {
+        "zh-CN": {
+          "name": "信号节点（模板示例）",
+          "summary": "基于 AI Games 模板构建的示例小游戏，演示仓库隔离本地存档、导入导出与局域网联机脚手架"
+        },
+        "en-US": {
+          "name": "Signal Grid (Template Demo)",
+          "summary": "Starter mini-game demonstrating repo-scoped browser storage, save import/export, and LAN WebRTC helper"
+        }
+      },
+      "logoUrl": "https://zjsycwmrbig.github.io/ai-games-template/assets/logo.svg",
+      "modes": [
+        "singleplayer",
+        "lan"
+      ],
+      "players": {
+        "min": 1,
+        "max": 2
+      },
+      "tags": [
+        "template",
+        "puzzle",
+        "starter"
+      ],
+      "features": {
+        "localSave": true,
+        "saveImportExport": true,
+        "cloudSave": false
+      },
+      "ai": {
+        "generatedBy": "template",
+        "engine": "vanilla-js"
+      },
+      "stats": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "openIssues": 0,
+        "pushedAt": "2026-12-19T04:41:09Z",
+        "popularityScore": 5
+      }
+    },
+    {
       "id": "zjsycwmrbig/drink-game",
       "repoUrl": "https://github.com/zjsycwmrbig/drink-game",
       "playUrl": "https://zjsycwmrbig.github.io/drink-game/index.html",
@@ -103,53 +150,6 @@
         "watchers": 0,
         "openIssues": 0,
         "pushedAt": "2026-12-19T04:41:13Z",
-        "popularityScore": 5
-      }
-    },
-    {
-      "id": "zjsycwmrbig/ai-games-template",
-      "repoUrl": "https://github.com/zjsycwmrbig/ai-games-template",
-      "playUrl": "https://zjsycwmrbig.github.io/ai-games-template/index.html",
-      "defaultLocale": "zh-CN",
-      "locales": {
-        "zh-CN": {
-          "name": "信号节点（模板示例）",
-          "summary": "基于 AI Games 模板构建的示例小游戏，演示仓库隔离本地存档、导入导出与局域网联机脚手架"
-        },
-        "en-US": {
-          "name": "Signal Grid (Template Demo)",
-          "summary": "Starter mini-game demonstrating repo-scoped browser storage, save import/export, and LAN WebRTC helper"
-        }
-      },
-      "logoUrl": "https://zjsycwmrbig.github.io/ai-games-template/assets/logo.svg",
-      "modes": [
-        "singleplayer",
-        "lan"
-      ],
-      "players": {
-        "min": 1,
-        "max": 2
-      },
-      "tags": [
-        "template",
-        "puzzle",
-        "starter"
-      ],
-      "features": {
-        "localSave": true,
-        "saveImportExport": true,
-        "cloudSave": false
-      },
-      "ai": {
-        "generatedBy": "template",
-        "engine": "vanilla-js"
-      },
-      "stats": {
-        "stars": 0,
-        "forks": 0,
-        "watchers": 0,
-        "openIssues": 0,
-        "pushedAt": "2026-12-19T04:41:09Z",
         "popularityScore": 5
       }
     }
