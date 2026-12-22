@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-22T13:06:09.732Z",
+  "generatedAt": "2026-12-22T22:35:35.251Z",
   "platform": {
     "name": "AI Games Hub",
     "topic": "ai-minigame",
@@ -54,54 +54,6 @@
         "watchers": 0,
         "openIssues": 1,
         "pushedAt": "2026-12-21T01:55:05Z",
-        "popularityScore": 5
-      }
-    },
-    {
-      "id": "zjsycwmrbig/dice-high-low",
-      "repoUrl": "https://github.com/zjsycwmrbig/dice-high-low",
-      "playUrl": "https://zjsycwmrbig.github.io/dice-high-low/index.html",
-      "defaultLocale": "zh-CN",
-      "locales": {
-        "zh-CN": {
-          "name": "双人骰子猜大小",
-          "summary": "仅限双人游玩的无限轮数骰子猜大小小游戏，支持局域网 P2P 实时联机与同屏双人对战，手机与电脑端全适配"
-        },
-        "en-US": {
-          "name": "Dice High-Low Duo",
-          "summary": "Endless 2-player dice high-low duel over serverless LAN WebRTC or local pass-and-play, tailored for mobile and desktop"
-        }
-      },
-      "logoUrl": "https://zjsycwmrbig.github.io/dice-high-low/assets/logo.svg",
-      "modes": [
-        "lan"
-      ],
-      "players": {
-        "min": 2,
-        "max": 2
-      },
-      "tags": [
-        "dice",
-        "two-player",
-        "endless",
-        "lan",
-        "casual"
-      ],
-      "features": {
-        "localSave": true,
-        "saveImportExport": true,
-        "cloudSave": false
-      },
-      "ai": {
-        "generatedBy": "antigravity",
-        "engine": "vanilla-js"
-      },
-      "stats": {
-        "stars": 0,
-        "forks": 0,
-        "watchers": 0,
-        "openIssues": 0,
-        "pushedAt": "2026-12-18T12:35:27Z",
         "popularityScore": 5
       }
     },
@@ -199,6 +151,54 @@
         "watchers": 0,
         "openIssues": 0,
         "pushedAt": "2026-12-19T04:41:09Z",
+        "popularityScore": 5
+      }
+    },
+    {
+      "id": "zjsycwmrbig/dice-high-low",
+      "repoUrl": "https://github.com/zjsycwmrbig/dice-high-low",
+      "playUrl": "https://zjsycwmrbig.github.io/dice-high-low/index.html",
+      "defaultLocale": "zh-CN",
+      "locales": {
+        "zh-CN": {
+          "name": "双人骰子猜大小",
+          "summary": "仅限双人游玩的无限轮数骰子猜大小小游戏，支持局域网 P2P 实时联机与同屏双人对战，手机与电脑端全适配"
+        },
+        "en-US": {
+          "name": "Dice High-Low Duo",
+          "summary": "Endless 2-player dice high-low duel over serverless LAN WebRTC or local pass-and-play, tailored for mobile and desktop"
+        }
+      },
+      "logoUrl": "https://zjsycwmrbig.github.io/dice-high-low/assets/logo.svg",
+      "modes": [
+        "lan"
+      ],
+      "players": {
+        "min": 2,
+        "max": 2
+      },
+      "tags": [
+        "dice",
+        "two-player",
+        "endless",
+        "lan",
+        "casual"
+      ],
+      "features": {
+        "localSave": true,
+        "saveImportExport": true,
+        "cloudSave": false
+      },
+      "ai": {
+        "generatedBy": "antigravity",
+        "engine": "vanilla-js"
+      },
+      "stats": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "openIssues": 0,
+        "pushedAt": "2026-12-18T12:35:27Z",
         "popularityScore": 5
       }
     }
