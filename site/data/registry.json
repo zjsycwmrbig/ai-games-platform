@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2027-01-01T04:24:37.775Z",
+  "generatedAt": "2027-01-01T14:04:55.249Z",
   "platform": {
     "name": "AI Games Hub",
     "topic": "ai-minigame",
@@ -9,34 +9,37 @@
   },
   "games": [
     {
-      "id": "zjsycwmrbig/dice-high-low",
-      "repoUrl": "https://github.com/zjsycwmrbig/dice-high-low",
-      "playUrl": "https://zjsycwmrbig.github.io/dice-high-low/index.html",
+      "id": "zjsycwmrbig/texas-holdem",
+      "repoUrl": "https://github.com/zjsycwmrbig/texas-holdem",
+      "playUrl": "https://zjsycwmrbig.github.io/texas-holdem/index.html",
       "defaultLocale": "zh-CN",
       "locales": {
         "zh-CN": {
-          "name": "双人骰子猜大小",
-          "summary": "仅限双人游玩的无限轮数骰子猜大小小游戏，支持局域网 P2P 实时联机与同屏双人对战，手机与电脑端全适配"
+          "name": "河牌社 · 德州扑克",
+          "summary": "和好友组队打德州，挑战内置 AI 或接入 DeepSeek。从翻牌练习、牌型速查和互动小测入门。"
         },
         "en-US": {
-          "name": "Dice High-Low Duo",
-          "summary": "Endless 2-player dice high-low duel over serverless LAN WebRTC or local pass-and-play, tailored for mobile and desktop"
+          "name": "River Club · Texas Hold’em",
+          "summary": "Play Texas Hold’em with friends, form teams, challenge local bots or DeepSeek, and learn with a guided hand and quizzes."
         }
       },
-      "logoUrl": "https://zjsycwmrbig.github.io/dice-high-low/assets/logo.svg",
+      "logoUrl": "https://zjsycwmrbig.github.io/texas-holdem/assets/logo.svg",
       "modes": [
+        "singleplayer",
         "lan"
       ],
       "players": {
-        "min": 2,
-        "max": 2
+        "min": 1,
+        "max": 6
       },
       "tags": [
-        "dice",
-        "two-player",
-        "endless",
+        "poker",
+        "cards",
+        "strategy",
+        "teams",
         "lan",
-        "casual"
+        "ai",
+        "tutorial"
       ],
       "features": {
         "localSave": true,
@@ -44,7 +47,6 @@
         "cloudSave": false
       },
       "ai": {
-        "generatedBy": "antigravity",
         "engine": "vanilla-js"
       },
       "stats": {
@@ -52,7 +54,7 @@
         "forks": 0,
         "watchers": 0,
         "openIssues": 0,
-        "pushedAt": "2026-12-18T12:35:27Z",
+        "pushedAt": "2027-01-01T13:33:40Z",
         "popularityScore": 5
       }
     },
@@ -104,35 +106,34 @@
       }
     },
     {
-      "id": "zjsycwmrbig/drink-game",
-      "repoUrl": "https://github.com/zjsycwmrbig/drink-game",
-      "playUrl": "https://zjsycwmrbig.github.io/drink-game/index.html",
+      "id": "zjsycwmrbig/dice-high-low",
+      "repoUrl": "https://github.com/zjsycwmrbig/dice-high-low",
+      "playUrl": "https://zjsycwmrbig.github.io/dice-high-low/index.html",
       "defaultLocale": "zh-CN",
       "locales": {
         "zh-CN": {
-          "name": "Drink Game · 扑克酒局环",
-          "summary": "手机端专属多人局域网扑克聚会游戏：环形卡通座次、52张牌全套玩法（逛三园/逢七过/小姐/精神病/捂鼻子/上厕所/免喝牌/K控酒量）与成员趣味互动"
+          "name": "双人骰子猜大小",
+          "summary": "仅限双人游玩的无限轮数骰子猜大小小游戏，支持局域网 P2P 实时联机与同屏双人对战，手机与电脑端全适配"
         },
         "en-US": {
-          "name": "Drink Game · Party Card Ring",
-          "summary": "Mobile-first multiplayer LAN party poker game with a cartoon player ring, full 52-card rule mapping, hand/status cards, and fun player interactions"
+          "name": "Dice High-Low Duo",
+          "summary": "Endless 2-player dice high-low duel over serverless LAN WebRTC or local pass-and-play, tailored for mobile and desktop"
         }
       },
-      "logoUrl": "https://zjsycwmrbig.github.io/drink-game/assets/logo.svg",
+      "logoUrl": "https://zjsycwmrbig.github.io/dice-high-low/assets/logo.svg",
       "modes": [
         "lan"
       ],
       "players": {
         "min": 2,
-        "max": 12
+        "max": 2
       },
       "tags": [
-        "party",
-        "cards",
-        "multiplayer",
+        "dice",
+        "two-player",
+        "endless",
         "lan",
-        "mobile",
-        "social"
+        "casual"
       ],
       "features": {
         "localSave": true,
@@ -141,15 +142,14 @@
       },
       "ai": {
         "generatedBy": "antigravity",
-        "engine": "vanilla-js",
-        "promptSummary": "Mobile-first multiplayer LAN party card ring game with full 52-card rule mapping (A-K), hand cards, passive status cards (2/10), mini-games (3/6/9, 7), and avatar interactions"
+        "engine": "vanilla-js"
       },
       "stats": {
         "stars": 0,
         "forks": 0,
         "watchers": 0,
         "openIssues": 0,
-        "pushedAt": "2026-12-19T04:41:13Z",
+        "pushedAt": "2026-12-18T12:35:27Z",
         "popularityScore": 5
       }
     },
@@ -199,6 +199,56 @@
         "watchers": 0,
         "openIssues": 1,
         "pushedAt": "2026-12-21T01:55:05Z",
+        "popularityScore": 5
+      }
+    },
+    {
+      "id": "zjsycwmrbig/drink-game",
+      "repoUrl": "https://github.com/zjsycwmrbig/drink-game",
+      "playUrl": "https://zjsycwmrbig.github.io/drink-game/index.html",
+      "defaultLocale": "zh-CN",
+      "locales": {
+        "zh-CN": {
+          "name": "Drink Game · 扑克酒局环",
+          "summary": "手机端专属多人局域网扑克聚会游戏：环形卡通座次、52张牌全套玩法（逛三园/逢七过/小姐/精神病/捂鼻子/上厕所/免喝牌/K控酒量）与成员趣味互动"
+        },
+        "en-US": {
+          "name": "Drink Game · Party Card Ring",
+          "summary": "Mobile-first multiplayer LAN party poker game with a cartoon player ring, full 52-card rule mapping, hand/status cards, and fun player interactions"
+        }
+      },
+      "logoUrl": "https://zjsycwmrbig.github.io/drink-game/assets/logo.svg",
+      "modes": [
+        "lan"
+      ],
+      "players": {
+        "min": 2,
+        "max": 12
+      },
+      "tags": [
+        "party",
+        "cards",
+        "multiplayer",
+        "lan",
+        "mobile",
+        "social"
+      ],
+      "features": {
+        "localSave": true,
+        "saveImportExport": true,
+        "cloudSave": false
+      },
+      "ai": {
+        "generatedBy": "antigravity",
+        "engine": "vanilla-js",
+        "promptSummary": "Mobile-first multiplayer LAN party card ring game with full 52-card rule mapping (A-K), hand cards, passive status cards (2/10), mini-games (3/6/9, 7), and avatar interactions"
+      },
+      "stats": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "openIssues": 0,
+        "pushedAt": "2026-12-19T04:41:13Z",
         "popularityScore": 5
       }
     }
