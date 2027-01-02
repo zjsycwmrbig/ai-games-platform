@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2027-01-01T22:58:39.025Z",
+  "generatedAt": "2027-01-02T03:54:20.977Z",
   "platform": {
     "name": "AI Games Hub",
     "topic": "ai-minigame",
@@ -8,54 +8,6 @@
     "platformRepo": "zjsycwmrbig/ai-games-platform"
   },
   "games": [
-    {
-      "id": "zjsycwmrbig/dice-high-low",
-      "repoUrl": "https://github.com/zjsycwmrbig/dice-high-low",
-      "playUrl": "https://zjsycwmrbig.github.io/dice-high-low/index.html",
-      "defaultLocale": "zh-CN",
-      "locales": {
-        "zh-CN": {
-          "name": "双人骰子猜大小",
-          "summary": "仅限双人游玩的无限轮数骰子猜大小小游戏，支持局域网 P2P 实时联机与同屏双人对战，手机与电脑端全适配"
-        },
-        "en-US": {
-          "name": "Dice High-Low Duo",
-          "summary": "Endless 2-player dice high-low duel over serverless LAN WebRTC or local pass-and-play, tailored for mobile and desktop"
-        }
-      },
-      "logoUrl": "https://zjsycwmrbig.github.io/dice-high-low/assets/logo.svg",
-      "modes": [
-        "lan"
-      ],
-      "players": {
-        "min": 2,
-        "max": 2
-      },
-      "tags": [
-        "dice",
-        "two-player",
-        "endless",
-        "lan",
-        "casual"
-      ],
-      "features": {
-        "localSave": true,
-        "saveImportExport": true,
-        "cloudSave": false
-      },
-      "ai": {
-        "generatedBy": "antigravity",
-        "engine": "vanilla-js"
-      },
-      "stats": {
-        "stars": 0,
-        "forks": 0,
-        "watchers": 0,
-        "openIssues": 0,
-        "pushedAt": "2026-12-18T12:35:27Z",
-        "popularityScore": 5
-      }
-    },
     {
       "id": "zjsycwmrbig/ai-games-template",
       "repoUrl": "https://github.com/zjsycwmrbig/ai-games-template",
@@ -104,34 +56,34 @@
       }
     },
     {
-      "id": "zjsycwmrbig/crypto-relics",
-      "repoUrl": "https://github.com/zjsycwmrbig/crypto-relics",
-      "playUrl": "https://zjsycwmrbig.github.io/crypto-relics/index.html",
+      "id": "zjsycwmrbig/dice-high-low",
+      "repoUrl": "https://github.com/zjsycwmrbig/dice-high-low",
+      "playUrl": "https://zjsycwmrbig.github.io/dice-high-low/index.html",
       "defaultLocale": "zh-CN",
       "locales": {
         "zh-CN": {
-          "name": "密印遗物 · SVG 加密数字资产",
-          "summary": "基于非对称签名、谜底加密与 GitHub Issue 时间戳认证墙的 SVG 数字资产铸造、验真与管理平台"
+          "name": "双人骰子猜大小",
+          "summary": "仅限双人游玩的无限轮数骰子猜大小小游戏，支持局域网 P2P 实时联机与同屏双人对战，手机与电脑端全适配"
         },
         "en-US": {
-          "name": "Crypto Relics · SVG Digital Assets",
-          "summary": "Zero-backend SVG digital asset minting, cryptographic verification, hidden payload unlocking, and GitHub-powered card management"
+          "name": "Dice High-Low Duo",
+          "summary": "Endless 2-player dice high-low duel over serverless LAN WebRTC or local pass-and-play, tailored for mobile and desktop"
         }
       },
-      "logoUrl": "https://zjsycwmrbig.github.io/crypto-relics/assets/logo.svg",
+      "logoUrl": "https://zjsycwmrbig.github.io/dice-high-low/assets/logo.svg",
       "modes": [
-        "singleplayer"
+        "lan"
       ],
       "players": {
-        "min": 1,
-        "max": 1
+        "min": 2,
+        "max": 2
       },
       "tags": [
-        "crypto",
-        "svg",
-        "collectible",
-        "puzzle",
-        "cards"
+        "dice",
+        "two-player",
+        "endless",
+        "lan",
+        "casual"
       ],
       "features": {
         "localSave": true,
@@ -139,16 +91,15 @@
         "cloudSave": false
       },
       "ai": {
-        "generatedBy": "gemini",
-        "engine": "vanilla-js",
-        "promptSummary": "Cryptographic SVG digital asset minting, offline verification, Issue timestamp registry wall, and GitHub Token admin panel"
+        "generatedBy": "antigravity",
+        "engine": "vanilla-js"
       },
       "stats": {
         "stars": 0,
         "forks": 0,
         "watchers": 0,
-        "openIssues": 1,
-        "pushedAt": "2026-12-21T01:55:05Z",
+        "openIssues": 0,
+        "pushedAt": "2026-12-18T12:35:27Z",
         "popularityScore": 5
       }
     },
@@ -203,6 +154,55 @@
       }
     },
     {
+      "id": "zjsycwmrbig/crypto-relics",
+      "repoUrl": "https://github.com/zjsycwmrbig/crypto-relics",
+      "playUrl": "https://zjsycwmrbig.github.io/crypto-relics/index.html",
+      "defaultLocale": "zh-CN",
+      "locales": {
+        "zh-CN": {
+          "name": "密印遗物 · SVG 加密数字资产",
+          "summary": "基于非对称签名、谜底加密与 GitHub Issue 时间戳认证墙的 SVG 数字资产铸造、验真与管理平台"
+        },
+        "en-US": {
+          "name": "Crypto Relics · SVG Digital Assets",
+          "summary": "Zero-backend SVG digital asset minting, cryptographic verification, hidden payload unlocking, and GitHub-powered card management"
+        }
+      },
+      "logoUrl": "https://zjsycwmrbig.github.io/crypto-relics/assets/logo.svg",
+      "modes": [
+        "singleplayer"
+      ],
+      "players": {
+        "min": 1,
+        "max": 1
+      },
+      "tags": [
+        "crypto",
+        "svg",
+        "collectible",
+        "puzzle",
+        "cards"
+      ],
+      "features": {
+        "localSave": true,
+        "saveImportExport": true,
+        "cloudSave": false
+      },
+      "ai": {
+        "generatedBy": "gemini",
+        "engine": "vanilla-js",
+        "promptSummary": "Cryptographic SVG digital asset minting, offline verification, Issue timestamp registry wall, and GitHub Token admin panel"
+      },
+      "stats": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "openIssues": 1,
+        "pushedAt": "2026-12-21T01:55:05Z",
+        "popularityScore": 5
+      }
+    },
+    {
       "id": "zjsycwmrbig/texas-holdem",
       "repoUrl": "https://github.com/zjsycwmrbig/texas-holdem",
       "playUrl": "https://zjsycwmrbig.github.io/texas-holdem/index.html",
@@ -248,7 +248,7 @@
         "forks": 0,
         "watchers": 0,
         "openIssues": 0,
-        "pushedAt": "2027-01-01T15:56:01Z",
+        "pushedAt": "2027-01-02T02:50:21Z",
         "popularityScore": 5
       }
     }
